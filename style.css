@@ -1,0 +1,289 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* Header */
+
+header {
+    text-align: center;
+    padding: 45px 20px;
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #667eea,
+            #764ba2
+        );
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+
+/* Navigation */
+
+nav {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    padding: 15px;
+
+    background-color: #222;
+}
+
+nav a {
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #667eea;
+}
+
+
+/* Main */
+
+main {
+    min-height: 500px;
+
+    padding: 40px 20px;
+}
+
+
+/* Hero */
+
+.hero {
+    text-align: center;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.hero h2 {
+    font-size: 35px;
+
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Section */
+
+section {
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 30px;
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    text-align: center;
+
+    color: #667eea;
+
+    margin-bottom: 25px;
+}
+
+
+/* Content */
+
+.content p {
+    margin-bottom: 15px;
+}
+
+.content h3 {
+    margin-top: 25px;
+}
+
+.content ul {
+    margin-left: 25px;
+}
+
+
+/* Cards */
+
+.cards {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+
+    min-width: 220px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background-color: #f5f6fa;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: #667eea;
+
+    margin-bottom: 10px;
+}
+
+
+/* Buttons */
+
+button,
+.btn {
+    display: inline-block;
+
+    padding: 12px 22px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background-color: #667eea;
+
+    color: white;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #764ba2;
+
+    transform: scale(1.05);
+}
+
+
+/* Form */
+
+form {
+    max-width: 600px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+input,
+textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+
+    padding: 20px;
+
+    background-color: #222;
+
+    color: white;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 10px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+}
